@@ -45,7 +45,13 @@ namespace ProjetoLire.Repositorio
                 return null;
             }
 
-            var usuario = new Usuario
+            var colunas = (IDictionary<string, object>)usuarioBanco;
+            if (!colunas.TryGetValue(nameof(Usuario.QuantidadeDeLivrosLidos), out var quantidade))
+            {
+                colunas.TryGetValue("QuantidadeLivrosLidos", out quantidade);
+            }
+
+            return new Usuario
             {
                 Id = usuarioBanco.Id,
                 Nome = usuarioBanco.Nome,
@@ -53,22 +59,23 @@ namespace ProjetoLire.Repositorio
                 Genero = (Genero)usuarioBanco.Genero,
                 Email = usuarioBanco.Email,
                 Senha = usuarioBanco.Senha,
-                QuantidadeDeLivrosLidos = usuarioBanco.QuantidadeDeLivrosLidos,
+                QuantidadeDeLivrosLidos = (int?)quantidade ?? 0,
                 DiasDisponiveisParaLer = usuarioBanco.DiasDisponiveisParaLer,
-                TempoDiarioPraLer = TimeOnly.FromTimeSpan(usuarioBanco.TempoDiarioPraLer),
-                DataNascimento = DateOnly.FromDateTime(usuarioBanco.DataNascimento),
-                DataCriacaoDaConta = DateOnly.FromDateTime(usuarioBanco.DataCriacaoDaConta),
+                TempoDiarioPraLer = usuarioBanco.TempoDiarioPraLer,
+                DataNascimento = usuarioBanco.DataNascimento,
+                DataCriacaoDaConta = usuarioBanco.DataCriacaoDaConta,
                 GenerosLiterariosFavorito = JsonSerializer.Deserialize<List<GeneroLiterario>>((string)usuarioBanco.GenerosLiterariosFavorito ?? "[]")
             };
-
-            return usuario;
         }
 
         public async Task<Usuario> ObterPeloEmail(string email)
         {
             var parametros = new { Email = email };
-            return await _contexto.Database.GetDbConnection().QueryFirstOrDefaultAsync<Usuario>("spObterUsuarioPeloEmail", parametros, commandType: CommandType.StoredProcedure);
+            var usuarioId = await _contexto.Database.GetDbConnection().QueryFirstOrDefaultAsync<int?>("spObterUsuarioPeloEmail", parametros, commandType: CommandType.StoredProcedure);
+
+            return usuarioId.HasValue ? await ObterPeloId(usuarioId.Value) : null;
         }
+
         public async Task<List<Usuario>> Listar()
         {
             var usuariosBanco = await _contexto.Database.GetDbConnection().QueryAsync<Usuario>("SELECT * FROM vwListarUsuarios");

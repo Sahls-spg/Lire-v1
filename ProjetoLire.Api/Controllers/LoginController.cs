@@ -24,11 +24,11 @@ namespace ProjetoLire.API.Controllers
             {
                 var token = await _loginAplicacao.LoginAsync(loginRequisicao);
 
-                if(token == null)
+                if (token == null)
                 {
-                    return Unauthorized();
+                    return Unauthorized("E-mail ou senha inválidos.");
                 }
-                
+
                 return Ok(token);
             }
             catch (Exception excecao)

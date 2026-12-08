@@ -7,11 +7,17 @@ namespace ProjetoLire.Services
 {
     public class GroqService : IGroqService
     {
+        private const string ChaveApiGroq = "";
         private readonly HttpClient _httpClient;
 
         public GroqService(HttpClient httpClient)
         {
             _httpClient = httpClient;
+
+            if (!string.IsNullOrWhiteSpace(ChaveApiGroq))
+            {
+                _httpClient.DefaultRequestHeaders.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer", ChaveApiGroq);
+            }
         }
         string url = "https://api.groq.com/openai/v1/chat/completions";
 
@@ -37,37 +43,25 @@ namespace ProjetoLire.Services
                         Tempo diário para leitura: {tempoDisponivel}
                         Dias disponíveis para leitura: {diasDisponiveis}
 
-                        REGRAS PARA GERAR A RECOMENDAÇÃO:
+                        SELEÇÃO DOS LIVROS:
+                        - Escolha exatamente três obras diferentes, compatíveis com os gêneros favoritos, a experiência e o tempo de leitura do usuário.
+                        - Para quem leu menos de 20 livros, priorize obras acessíveis e mais curtas. A partir de 20, considere também obras mais elaboradas.
+                        - Recomende obras reais com edição publicada em português. Use o título oficial dessa edição e o nome do autor como aparecem no catálogo.
+                        - Escreva apenas o título e o autor, sem edição, editora, ISBN ou observações. Prefira obras com título e autoria fáceis de localizar.
+                        - Considere edições, traduções e variações do mesmo título como a mesma obra. Se encontrar uma repetição ou tiver dúvida sobre a existência de uma obra, substitua esse item por outra obra real e mantenha o total de três.
 
-                        1. Priorize os gêneros favoritos do usuário.
-
-                        2. Considere a experiência do leitor:
-                        - Se leu menos de 20 livros, prefira leituras acessíveis e com menas páginas.
-
-                        - Se já leu mais de 20 livros, explore obras mais elaboradas e diferentes.
-
-                        3. Considere o tempo disponível para leitura.
-                        Prefira livros com tamanho e complexidade
-                        compatíveis com a rotina do usuário.
-
-                        4. Não recomende apenas livros famosos.
-                        Explore obras menos convencionais e autores contemporâneos.
-
-                        5. Escolha livros diferentes entre si, mas que tenham relação com os interesses do leitor.
-
-                        6. Recomende apenas livros reais que possuam edição publicada em português.
-
-                        7. Não repita títulos na mesma resposta.
-                        Não invente livros nem autores.
-
-                        8. Considere primeiro a compatibilidade com o perfil, depois a diversidade das sugestões.
-
-                        Retorne exclusivamente um JSON válido com três livros, contendo somente titulo e autor.
-
-                        Não inclua explicações ou texto fora do JSON.
+                        FORMATO DA RESPOSTA:
+                        - Retorne somente um array JSON na raiz, com exatamente três objetos.
+                        - Cada objeto deve conter somente os campos "titulo" e "autor", ambos preenchidos com texto.
+                        - Prefira edições com capa e sinopse em catálogos. Se tiver dúvida sobre a edição, escolha outra obra.
+                        - Antes de responder, confira o total de três itens e confirme que são três obras distintas.
+                        - Não inclua Markdown, explicações ou texto fora do JSON.
                     """;
 
-            _httpClient.DefaultRequestHeaders.Authorization = new System.Net.Http.Headers.AuthenticationHeaderValue("Bearer");
+            if (string.IsNullOrWhiteSpace(_httpClient.DefaultRequestHeaders.Authorization?.Parameter))
+            {
+                throw new InvalidOperationException("A chave da Groq não está configurada.");
+            }
 
             var payload = new
             {

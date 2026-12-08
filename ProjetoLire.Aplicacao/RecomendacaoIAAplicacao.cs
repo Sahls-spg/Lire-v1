@@ -31,7 +31,7 @@ namespace ProjetoLire.Aplicacao
                 throw new Exception("Usuário não encontrado.");
             }
 
-            var recomendacoesGroq = await _groqService.RecomendarLivrosAsync(usuario.DataNascimento, usuario.Genero, usuario.QuantidadeDeLivrosLidos, usuario.GenerosLiterariosFavorito, usuario.TempoDiarioPraLer, usuario.DiasDisponiveisParaLer);
+            var recomendacoesGroq = await _groqService.RecomendarLivrosAsync(DateOnly.FromDateTime(usuario.DataNascimento), usuario.Genero, usuario.QuantidadeDeLivrosLidos, usuario.GenerosLiterariosFavorito, TimeOnly.FromTimeSpan(usuario.TempoDiarioPraLer), usuario.DiasDisponiveisParaLer);
 
             if (recomendacoesGroq == null)
             {
@@ -54,9 +54,11 @@ namespace ProjetoLire.Aplicacao
                     continue;
                 }
 
-                var livroDominio = _livroRepositorio.ObterPeloTituloEAutor(recomendacao.Titulo, recomendacao.Autor);
+                var livroDominio = await _livroRepositorio.ObterPeloTituloEAutor(recomendacao.Titulo, recomendacao.Autor);
 
-                if (livroDominio != null)
+                if (livroDominio != null &&
+                    !string.IsNullOrWhiteSpace(livroDominio.Sinopse) &&
+                    !string.IsNullOrWhiteSpace(livroDominio.ImagemCapa))
                 {
                     livrosRecomendados.Add(livroDominio);
                     continue;
@@ -69,9 +71,13 @@ namespace ProjetoLire.Aplicacao
                     continue;
                 }
 
-                var volumeInfo = livrosGoogle[0].VolumeInfo;
+                var volumeInfo = livrosGoogle.Select(livro => livro.VolumeInfo).FirstOrDefault(volume =>
+                    volume != null &&
+                    !string.IsNullOrWhiteSpace(volume.Title) &&
+                    !string.IsNullOrWhiteSpace(volume.Description) &&
+                    !string.IsNullOrWhiteSpace(volume.ImageLinks?.Thumbnail));
 
-                if (volumeInfo == null || string.IsNullOrWhiteSpace(volumeInfo.Title))
+                if (volumeInfo == null)
                 {
                     continue;
                 }
@@ -86,7 +92,14 @@ namespace ProjetoLire.Aplicacao
                     ImagemCapa = volumeInfo.ImageLinks?.Thumbnail ?? ""
                 };
 
-                _livroRepositorio.Cadastrar(novoLivro);
+                if (livroDominio == null)
+                {
+                    await _livroRepositorio.Cadastrar(novoLivro);
+                }
+                else
+                {
+                    novoLivro.Id = livroDominio.Id;
+                }
 
                 livrosRecomendados.Add(novoLivro);
             }

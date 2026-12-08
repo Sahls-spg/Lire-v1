@@ -11,10 +11,10 @@ namespace ProjetoLire.Dominio.Entidades
         public string Email { get; set; }
         public string Senha { get; set; }
         public int QuantidadeDeLivrosLidos { get; set; }
-        public TimeOnly TempoDiarioPraLer { get; set; }
+        public TimeSpan TempoDiarioPraLer { get; set; }
         public int DiasDisponiveisParaLer { get; set; }
-        public DateOnly DataNascimento { get; set; }
-        public DateOnly DataCriacaoDaConta { get; set; }
+        public DateTime DataNascimento { get; set; }
+        public DateTime DataCriacaoDaConta { get; set; }
         public List<GeneroLiterario> GenerosLiterariosFavorito { get; set; }
         public List<LivroBiblioteca> LivrosBiblioteca { get; set; }
         public List<PlanoLeitura> PlanosLeitura { get; set; }
@@ -22,7 +22,7 @@ namespace ProjetoLire.Dominio.Entidades
 
         public Usuario()
         {
-            DataCriacaoDaConta = DateOnly.FromDateTime(DateTime.Now.Date);
+            DataCriacaoDaConta = DateTime.Today;
         }
     }
 }

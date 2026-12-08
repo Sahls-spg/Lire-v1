@@ -69,3 +69,18 @@ C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Dominio\obj\Debug\
 C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Dominio\obj\Debug\net8.0\refint\ProjetoLire.Dominio.dll
 C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.pdb
 C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Dominio\obj\Debug\net8.0\ref\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\bin\Debug\net8.0\ProjetoLire.Dominio.deps.json
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.AssemblyInfoInputs.cache
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.AssemblyInfo.cs
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.sourcelink.json
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\refint\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Dominio\obj\Debug\net8.0\ref\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\.gemini\antigravity\brain\2002be02-12b3-440e-be60-5b2f7777aa86\scratch\api-out\ProjetoLire.Dominio.deps.json
+C:\Users\PCGAME\.gemini\antigravity\brain\2002be02-12b3-440e-be60-5b2f7777aa86\scratch\api-out\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\.gemini\antigravity\brain\2002be02-12b3-440e-be60-5b2f7777aa86\scratch\api-out\ProjetoLire.Dominio.pdb

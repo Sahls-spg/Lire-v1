@@ -17,10 +17,10 @@ namespace ProjetoLire.Repositorio.Configuracoes
             builder.Property(usuario => usuario.Email).HasColumnName("Email").IsRequired(true);
             builder.Property(usuario => usuario.Senha).HasColumnName("Senha").IsRequired(true);
             builder.Property(usuario => usuario.QuantidadeDeLivrosLidos).HasColumnName("QuantidadeLivrosLidos").IsRequired(true);
-            builder.Property(usuario => usuario.TempoDiarioPraLer).HasColumnName("TempoDiarioPraLer").IsRequired(true);
+            builder.Property(usuario => usuario.TempoDiarioPraLer).HasColumnName("TempoDiarioPraLer").HasColumnType("time").IsRequired(true);
             builder.Property(usuario => usuario.DiasDisponiveisParaLer).HasColumnName("DiasDisponiveisParaLer").IsRequired(true);
-            builder.Property(usuario => usuario.DataNascimento).HasColumnName("DataNascimento").IsRequired(true);
-            builder.Property(usuario => usuario.DataCriacaoDaConta).HasColumnName("DataCriacaoDaConta").IsRequired(true);
+            builder.Property(usuario => usuario.DataNascimento).HasColumnName("DataNascimento").HasColumnType("date").IsRequired(true);
+            builder.Property(usuario => usuario.DataCriacaoDaConta).HasColumnName("DataCriacaoDaConta").HasColumnType("date").IsRequired(true);
 
             builder
                 .HasMany(usuario => usuario.LivrosBiblioteca)

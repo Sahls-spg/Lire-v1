@@ -1,37 +1,28 @@
 using ProjetoLire.Aplicacao.DTO;
 using ProjetoLire.Aplicacao.Interfaces;
 using ProjetoLire.Aplicacao.JWT;
+using ProjetoLire.Repositorio.Interfaces;
 
 namespace ProjetoLire.Aplicacao
 {
     public class LoginAplicacao : ILoginAplicacao
     {
-        private readonly IUsuarioAplicacao _usuarioAplicacao;
+        private readonly IUsuarioRepositorio _usuarioRepositorio;
         private readonly TokenService _tokenservice;
 
-        public LoginAplicacao(IUsuarioAplicacao usuarioAplicacao, TokenService tokenService)
+        public LoginAplicacao(IUsuarioRepositorio usuarioRepositorio, TokenService tokenService)
         {
-            _usuarioAplicacao = usuarioAplicacao;
+            _usuarioRepositorio = usuarioRepositorio;
             _tokenservice = tokenService;
         }
 
         public async Task<LoginResposta> LoginAsync(LoginRequisicao loginRequisicao)
         {
-            if(string.IsNullOrWhiteSpace(loginRequisicao.Email) || string.IsNullOrWhiteSpace(loginRequisicao.Senha))
-            {
-                throw new Exception("É necessário informar o e-mail e a senha");
-            }
+            var usuario = await _usuarioRepositorio.ObterPeloEmail(loginRequisicao.Email);
 
-            var usuario = await _usuarioAplicacao.ObterPeloEmailAsync(loginRequisicao.Email);
-
-            if(usuario == null)
+            if (usuario == null || usuario.Senha != loginRequisicao.Senha)
             {
-                throw new Exception("Usuário não encontrado, verifique se o e-mail informado está correto.");
-            }
-
-            if(usuario.Senha != loginRequisicao.Senha)
-            {
-                throw new Exception("Senha inválida, verifique se a senha informada está correta.");
+                return null;
             }
 
             var tokenGerado = _tokenservice.GerarToken(usuario);

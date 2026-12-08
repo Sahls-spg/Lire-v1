@@ -13,7 +13,7 @@ namespace ProjetoLire.Dominio.Entidades
 
         public PlanoLeitura()
         {
-            TimeSpan tempoDiario = Usuario.TempoDiarioPraLer.ToTimeSpan();
+            TimeSpan tempoDiario = Usuario.TempoDiarioPraLer;
 
             TimeSpan paginasPorDia = tempoDiario / 5; 
 

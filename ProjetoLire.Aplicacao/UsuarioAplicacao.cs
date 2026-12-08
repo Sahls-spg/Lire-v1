@@ -43,10 +43,10 @@ namespace ProjetoLire.Aplicacao
                 Email = usuario.Email,
                 Senha = usuario.Senha,
                 QuantidadeDeLivrosLidos = usuario.QuantidadeLivrosLidos,
-                TempoDiarioPraLer = usuario.TempoDiarioPraLer,
+                TempoDiarioPraLer = usuario.TempoDiarioPraLer.ToTimeSpan(),
                 DiasDisponiveisParaLer = usuario.DiasDisponiveisParaLer,
                 GenerosLiterariosFavorito = usuario.GenerosLiterariosFavorito,
-                DataNascimento = usuario.DataNascimento
+                DataNascimento = usuario.DataNascimento.ToDateTime(TimeOnly.MinValue)
             };
 
             await _usuarioRepositorio.Criar(usuarioDominio);
@@ -67,7 +67,7 @@ namespace ProjetoLire.Aplicacao
             usuarioDominio.Nome = usuario.Nome;
             usuarioDominio.Sobrenome = usuario.Sobrenome;
             usuarioDominio.Email = usuario.Email;
-            usuarioDominio.DataNascimento = usuario.DataNascimento;
+            usuarioDominio.DataNascimento = usuario.DataNascimento.ToDateTime(TimeOnly.MinValue);
 
             await _usuarioRepositorio.Atualizar(usuarioDominio);
         }
@@ -102,10 +102,10 @@ namespace ProjetoLire.Aplicacao
                 Genero = usuarioDominio.Genero,
                 Email = usuarioDominio.Email,
                 QuantidadeLivrosLidos = usuarioDominio.QuantidadeDeLivrosLidos,
-                TempoDiarioPraLer = usuarioDominio.TempoDiarioPraLer,
+                TempoDiarioPraLer = TimeOnly.FromTimeSpan(usuarioDominio.TempoDiarioPraLer),
                 DiasDisponiveisParaLer = usuarioDominio.DiasDisponiveisParaLer,
-                DataNascimento = usuarioDominio.DataNascimento,
-                DataCriacaoDaConta = usuarioDominio.DataCriacaoDaConta,
+                DataNascimento = DateOnly.FromDateTime(usuarioDominio.DataNascimento),
+                DataCriacaoDaConta = DateOnly.FromDateTime(usuarioDominio.DataCriacaoDaConta),
                 GenerosLiterariosFavorito = usuarioDominio.GenerosLiterariosFavorito
             };
 
