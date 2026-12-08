@@ -38,6 +38,11 @@ namespace ProjetoLire.Repositorio
             return await _contexto.Database.GetDbConnection().QueryFirstOrDefaultAsync<Livro>("spObterLivroPorID", parametros,commandType:CommandType.StoredProcedure);
         }
 
+        public async Task<Livro> ObterPeloTituloEAutor(string titulo, string autor)
+        {
+            return _contexto.Livros.Where(livro => livro.Titulo == titulo && livro.Autor == autor).FirstOrDefault();
+        }
+
         public async Task<List<Livro>> Listar()
         {
             var livros = await _contexto.Database.GetDbConnection().QueryAsync<Livro>("SELECT * FROM vwListarLivros");

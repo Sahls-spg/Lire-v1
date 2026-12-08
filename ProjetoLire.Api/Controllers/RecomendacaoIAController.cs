@@ -6,7 +6,6 @@ namespace ProjetoLire.API.Controllers
 {
     [ApiController]
     [Route("[controller]")]
-    [Authorize]
 
     public class RecomendacaoIAController : ControllerBase
     {
