@@ -1,0 +1,5 @@
+{
+  "explorer.fileNesting.enabled": false,
+    "discord.enabled": true,
+    "dotnet.defaultSolution": "ProjetoLire.slnx"
+}

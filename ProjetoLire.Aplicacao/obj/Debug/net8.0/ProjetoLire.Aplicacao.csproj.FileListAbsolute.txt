@@ -1,0 +1,117 @@
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.deps.json
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.AssemblyReference.cache
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfoInputs.cache
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfo.cs
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.sourcelink.json
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoL.0D238C66.Up2Date
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\refint\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ref\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.deps.json
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.dll
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.pdb
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.AssemblyReference.cache
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfoInputs.cache
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfo.cs
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.sourcelink.json
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoL.0D238C66.Up2Date
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\refint\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Desktop\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ref\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.deps.json
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.pdb
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.AssemblyReference.cache
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfoInputs.cache
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfo.cs
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.sourcelink.json
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoL.0D238C66.Up2Date
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\refint\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\obj\Debug\net8.0\ref\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.deps.json
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.dll
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.pdb
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.AssemblyReference.cache
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfoInputs.cache
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfo.cs
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.sourcelink.json
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoL.0D238C66.Up2Date
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\refint\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Downloads\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ref\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.deps.json
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.AssemblyReference.cache
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfoInputs.cache
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfo.cs
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.sourcelink.json
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoL.0D238C66.Up2Date
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\refint\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\obj\Debug\net8.0\ref\ProjetoLire.Aplicacao.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Services.dll
+C:\Users\Noite\Desktop\Alunos-Noite\Sara\Lire-API\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Services.pdb
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Services.dll
+C:\Users\PCGAME\Desktop\Sara\Lire\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Services.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\refint\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.AssemblyReference.cache
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfoInputs.cache
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.AssemblyInfo.cs
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoLire.Aplicacao.sourcelink.json
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.deps.json
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Aplicacao.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Services.dll
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Dominio.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Repositorio.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\bin\Debug\net8.0\ProjetoLire.Services.pdb
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ProjetoL.0D238C66.Up2Date
+C:\Users\PCGAME\Desktop\Lire - Backend\ProjetoLire.Aplicacao\obj\Debug\net8.0\ref\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\.gemini\antigravity\brain\2002be02-12b3-440e-be60-5b2f7777aa86\scratch\api-out\ProjetoLire.Aplicacao.deps.json
+C:\Users\PCGAME\.gemini\antigravity\brain\2002be02-12b3-440e-be60-5b2f7777aa86\scratch\api-out\ProjetoLire.Aplicacao.dll
+C:\Users\PCGAME\.gemini\antigravity\brain\2002be02-12b3-440e-be60-5b2f7777aa86\scratch\api-out\ProjetoLire.Aplicacao.pdb
