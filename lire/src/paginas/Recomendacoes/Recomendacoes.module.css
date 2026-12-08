@@ -79,7 +79,7 @@
     }
 }
 
-button {
+.pagina_conteudo button {
     text-decoration: none;
     border: none;
     color: #ffff;
@@ -91,7 +91,7 @@ button {
     cursor: pointer;
 }
 
-button:hover {
+.pagina_conteudo button:hover {
     background-color: #c29e80;
 }
 

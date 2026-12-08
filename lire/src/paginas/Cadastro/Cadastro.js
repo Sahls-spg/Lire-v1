@@ -91,12 +91,9 @@ export function Cadastro() {
         };
 
         try {
-            const response = await UsuarioAPI.criarAsync(nome, sobrenome, email, senha, quantidadeLivrosLidos, dataNascimento, generoSelecionado, generosLiterariosSelecionado, diasDisponiveis, tempoDiario);
-
-            if (response?.status === 200) {
-                mostrarAlerta("Usuário cadastrado com sucesso!", 'sucess')
-                navigate("/home");
-            };
+            await UsuarioAPI.criarAsync(nome, sobrenome, email, senha, quantidadeLivrosLidos, dataNascimento, generoSelecionado, generosLiterariosSelecionado, diasDisponiveis, tempoDiario);
+            navigate("/");
+            mostrarAlerta("Usuário cadastrado com sucesso!", 'success');
         }
         catch (error) 
         {

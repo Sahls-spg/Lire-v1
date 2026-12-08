@@ -3,24 +3,54 @@ import { useEffect, useState } from "react";
 import { TopBar } from "../../componentes/TopBar/TopBar";
 import { jwtDecode } from "jwt-decode";
 import RecomendacaoIAAPI from "../../services/recomendacaoIAAPI";
+import { useAlert } from "../../componentes/Alert/AlertContext";
+
+function cardLivro(livro) {
+    const titulo = livro.titulo?.trim().toLowerCase();
+    const autor = livro.autor?.trim().toLowerCase();
+    return titulo ? JSON.stringify([titulo, autor ?? ""]) : livro.id;
+}
+
+function removerLivrosDuplicados(livros) {
+    const livrosAdicionados = new Set();
+
+    return livros.filter(livro => {
+        const livroAtual = cardLivro(livro);
+        if (livrosAdicionados.has(livroAtual)) return false;
+
+        livrosAdicionados.add(livroAtual);
+        return true;
+    });
+}
 
 export function Recomendacoes() {
     const [livros, setLivros] = useState([]);
     const [livroSelecionado, setLivroSelecionado] = useState(null);
     const [carregando, setCarregando] = useState(false);
+    const { mostrarAlerta } = useAlert();
 
     useEffect(() => {
-        const token = localStorage.getItem("token");
+        try {
+            const token = localStorage.getItem("token");
+            if (!token) return;
 
-        if (token == null) {
-            return;
+            const usuarioId = jwtDecode(token).sub;
+            if (!usuarioId) return;
+
+            const recomendacoesAnteriores = localStorage.getItem(`recomendacoes${usuarioId}`);
+            if (!recomendacoesAnteriores) return;
+
+            const livrosSalvos = JSON.parse(recomendacoesAnteriores);
+            if (!Array.isArray(livrosSalvos)) return;
+
+            const livrosValidos = livrosSalvos.filter(livro =>
+                typeof livro?.titulo === "string" &&
+                (livro.autor == null || typeof livro.autor === "string")
+            );
+            setLivros(removerLivrosDuplicados(livrosValidos));
         }
-
-        const usuarioId = jwtDecode(token).sub;
-        const recomendacoesAnteriores = localStorage.getItem(`recomendacoes${usuarioId}`);
-
-        if (recomendacoesAnteriores != null) {
-            setLivros(JSON.parse(recomendacoesAnteriores));
+        catch {
+            // A tela continua disponível quando as recomendações salvas não podem ser lidas.
         }
     }, []);
 
@@ -39,7 +69,7 @@ export function Recomendacoes() {
 
             const novasRecomendacoes = await RecomendacaoIAAPI.gerarRecomendacoes(usuarioId);
 
-            const todosLivrosRecomendados = novasRecomendacoes.concat(livros);
+            const todosLivrosRecomendados = removerLivrosDuplicados([...novasRecomendacoes, ...livros]);
 
             setLivros(todosLivrosRecomendados);
 
@@ -47,6 +77,7 @@ export function Recomendacoes() {
         }
         catch (error) {
             console.error("Erro ao buscar recomendações:", error);
+            mostrarAlerta("Não foi possível buscar novos livros.", "danger");
         }
         finally {
             setCarregando(false);
@@ -80,7 +111,7 @@ export function Recomendacoes() {
 
                 <div className={style.lista_livros}>
                     {livros.map((livro) => (
-                        <div className={style.card_livro} key={livro.id}>
+                        <div className={style.card_livro} key={cardLivro(livro)}>
 
                             {exibirCapa(livro)}
 

@@ -93,19 +93,22 @@
     position: relative;
 }
 
-.botao_verSenha
-{
-    background: none;
-    border: none;
-    bottom: 2rem;
+.login_conteudo form .campo_senha input {
+    padding-right: 44px;
+}
 
+.botao_verSenha {
     position: absolute;
-    right: 12px;
-    top: 50%;
-
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    inset: 0 8px 0 auto;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #2e1603;
+    font-size: 20px;
     cursor: pointer;
 }
 

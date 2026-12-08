@@ -16,14 +16,6 @@ export function Login() {
     const navigate = useNavigate();
     const { mostrarAlerta } = useAlert();
 
-    const validarEmail = () => {
-        return email.length >= 10
-    };
-
-    const validarSenha = () => {
-        return senha.length >= 6
-    };
-
     async function handleSenha() {
         verSenha === 'password' ? setVerSenha('text') : setVerSenha('password')
     }
@@ -31,33 +23,27 @@ export function Login() {
     async function handleLogin(e) {
         e.preventDefault();
 
-        if (!validarEmail()) {
-            mostrarAlerta("Insira um e-mail válido!", 'warning');
-            return;
-        }
-
-        if (!validarSenha()) {
-            mostrarAlerta("A senha deve conter no mínimo 6 caracteres!", 'warning');
-            return;
-        };
-
         try {
-            const response = await LoginAPI.loginAsync(email, senha);
+            const { data } = await LoginAPI.loginAsync(email.trim(), senha);
+            const token = data?.token;
 
-            if (response?.status === 200) {
-                mostrarAlerta("Bem - vindo(a) ao Lire!", 'sucess');
-                localStorage.setItem("token", response.data.token);
-                navigate("/home");
-            };
+            if (typeof token !== 'string' || !token.trim()) {
+                mostrarAlerta("O servidor não retornou uma sessão válida.", 'danger');
+                return;
+            }
+
+            localStorage.setItem("token", token);
+            navigate("/recomendacoes", { replace: true });
+            mostrarAlerta("Bem-vindo(a) ao Lire!", 'success');
         }
         catch (error) {
             if (error.response?.status === 400) 
             {
-                mostrarAlerta("Usuário não encontrado, faça seu cadastro!", 'danger');
+                mostrarAlerta("Confira os dados informados e tente novamente.", 'danger');
             }
             else if (error.response?.status === 401) 
             {
-                mostrarAlerta("Senha incorreta, porfavor digite sua senha novamente.", 'danger');
+                mostrarAlerta("E-mail ou senha inválidos.", 'danger');
                 setSenha("");
             }
             else 
@@ -95,7 +81,7 @@ export function Login() {
                                 onChange={(e) => setSenha(e.target.value)}
                                 required
                             />
-                            <button type={"button"} onClick={handleSenha} className={style.botao_verSenha}>
+                            <button type={"button"} onClick={handleSenha} className={style.botao_verSenha} aria-label={verSenha === "password" ? "Mostrar senha" : "Ocultar senha"}>
                                 {verSenha === 'password' ? <IoIosEyeOff /> : <IoIosEye />}
                             </button>
                         </div>

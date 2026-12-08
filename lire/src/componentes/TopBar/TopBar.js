@@ -18,21 +18,6 @@ export function TopBar({ children }) {
             <div className={style.topbar_conteudo}>
                 <img src={Logo} alt="Logo Lire" className={style.logo}/>
                 <div className={style.botoes_menu}>
-                    <Link to="/home">
-                        <PiHouseBold />
-                        <h3>Home</h3>
-                    </Link>
-
-                    <Link to="/biblioteca">
-                        <IoLibraryOutline />
-                        <h3>Biblioteca</h3>
-                    </Link>
-
-                    <Link to="/planosdeleitura">
-                        <MdOutlineAutoStories />
-                        <h3>Planos de Leitura</h3>
-                    </Link>
-
                     <Link to="/recomendacoes">
                         <PiShootingStarBold />
                         <h3>Recomendações</h3>
